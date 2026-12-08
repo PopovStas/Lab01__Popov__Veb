@@ -191,7 +191,6 @@
                     case 6: dayName = "Субота"; break;
                     case 7: dayName = "Неділя"; break;
                 }
-                // Виводимо в вікно браузера (на сторінку)
                 container.style.display = "block";
                 output.innerHTML = `Ви ввели <b>${day}</b>. Це — <b>${dayName}</b>.`;
             } else {
@@ -199,6 +198,7 @@
                 output.innerHTML = "<span style='color: red;'>Помилка! Введіть число від 1 до 7.</span>";
             }
         }
+    
     </script>
 </body>
 </html>
